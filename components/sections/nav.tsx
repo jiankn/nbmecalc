@@ -274,12 +274,12 @@ export function Nav() {
 
           {session.status === "anon" && (
             <>
-              <Link
+              <a
                 href="/login"
                 className="px-3 py-2 text-base font-semibold text-black hover:opacity-70 transition"
               >
                 Sign in
-              </Link>
+              </a>
               <Button
                 variant="secondary"
                 size="sm"
@@ -331,30 +331,30 @@ export function Nav() {
 
                     <div className="my-1 h-px bg-gray-100" />
 
-                    <Link
+                    <a
                       href="/dashboard"
                       className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-gray-700 transition hover:bg-mint-50 hover:text-mint-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500"
                       onClick={() => setAccountOpen(false)}
                     >
                       <LayoutDashboard className="h-4 w-4" aria-hidden="true" />
                       Dashboard
-                    </Link>
-                    <Link
+                    </a>
+                    <a
                       href="/dashboard/billing"
                       className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-gray-700 transition hover:bg-mint-50 hover:text-mint-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500"
                       onClick={() => setAccountOpen(false)}
                     >
                       <CreditCard className="h-4 w-4" aria-hidden="true" />
                       {user.lifetimeAccess ? "Lifetime access" : "View plans"}
-                    </Link>
-                    <Link
+                    </a>
+                    <a
                       href="/dashboard/settings"
                       className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-gray-700 transition hover:bg-mint-50 hover:text-mint-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500"
                       onClick={() => setAccountOpen(false)}
                     >
                       <Settings className="h-4 w-4" aria-hidden="true" />
                       Account settings
-                    </Link>
+                    </a>
 
                     <div className="my-1 h-px bg-gray-100" />
 
@@ -437,13 +437,13 @@ export function Nav() {
                   >
                     Try the free predictor
                   </Link>
-                  <Link
+                  <a
                     href="/login"
                     className="mx-2 flex min-h-12 items-center justify-center rounded-full border-2 border-gray-950/70 px-4 py-3 text-base font-semibold text-gray-950 transition-colors hover:bg-gray-950/10 active:bg-gray-950/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-950 focus-visible:ring-offset-2 focus-visible:ring-offset-mint-500"
                     onClick={() => setMobileOpen(false)}
                   >
                     Sign in
-                  </Link>
+                  </a>
                 </>
               )}
 
@@ -465,30 +465,30 @@ export function Nav() {
                     </div>
                   </div>
                   <div className="p-2">
-                    <Link
+                    <a
                       href="/dashboard"
                       className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-gray-700 hover:bg-mint-50"
                       onClick={() => setMobileOpen(false)}
                     >
                       <LayoutDashboard className="h-4 w-4" aria-hidden="true" />
                       Dashboard
-                    </Link>
-                    <Link
+                    </a>
+                    <a
                       href="/dashboard/billing"
                       className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-gray-700 hover:bg-mint-50"
                       onClick={() => setMobileOpen(false)}
                     >
                       <CreditCard className="h-4 w-4" aria-hidden="true" />
                       {user.lifetimeAccess ? "Lifetime access" : "View plans"}
-                    </Link>
-                    <Link
+                    </a>
+                    <a
                       href="/dashboard/settings"
                       className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-gray-700 hover:bg-mint-50"
                       onClick={() => setMobileOpen(false)}
                     >
                       <Settings className="h-4 w-4" aria-hidden="true" />
                       Account settings
-                    </Link>
+                    </a>
                     <button
                       type="button"
                       className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-gray-600 hover:bg-gray-50 disabled:cursor-wait disabled:opacity-50"

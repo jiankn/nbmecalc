@@ -88,6 +88,17 @@ export default function RootLayout({
     // suppressHydrationWarning：免广告脚本会在 React 接管前给 <html> 加 data-ad-free 属性。
     <html lang="en" className={`${jakarta.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
+        <meta name="referrer" content="strict-origin" />
+        {/* 敏感入口使用整页导航，避免 PVUV 将上一个完整网址作为来源上报。 */}
+        <script
+          defer
+          src="https://www.pvuv.ai/f.js"
+          data-site="aUhoVYd5"
+          data-api="https://in.pvuv.ai"
+          data-adguard="balanced"
+          data-exclude="/login,/login/*,/verify,/verify/*,/recover,/recover/*,/checkout,/checkout/*,/dashboard,/dashboard/*,/report,/report/*,/feedback,/feedback/*,/share,/share/*"
+          data-spa="false"
+        />
         <AdSenseScript />
       </head>
       <body className="font-sans antialiased">

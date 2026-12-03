@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { Check, Sparkles, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -63,7 +62,6 @@ export function Pricing() {
   const [error, setError] = useState<string | null>(null);
   const session = useSession();
   const offer = getLifetimeOffer();
-  const router = useRouter();
   const hasLifetime =
     session.status === "authed" && session.user.lifetimeAccess;
 
@@ -80,7 +78,7 @@ export function Pricing() {
     const resumePath = buildLifetimeResumePath(checkoutSource);
 
     if (session.status === "anon") {
-      router.push(`/login?next=${encodeURIComponent(resumePath)}`);
+      window.location.assign(`/login?next=${encodeURIComponent(resumePath)}`);
       return;
     }
     if (session.status === "loading") return;
@@ -94,7 +92,7 @@ export function Pricing() {
       });
       const json = (await response.json()) as { url?: string; error?: string };
       if (response.status === 401) {
-        router.push(`/login?next=${encodeURIComponent(resumePath)}`);
+        window.location.assign(`/login?next=${encodeURIComponent(resumePath)}`);
         return;
       }
       if (!response.ok || !json.url) {
@@ -223,7 +221,7 @@ export function Pricing() {
 
             {hasLifetime ? (
               <Button variant="outline" size="lg" className="w-full mb-8" asChild>
-                <Link href="/dashboard">Lifetime access active</Link>
+                <a href="/dashboard">Lifetime access active</a>
               </Button>
             ) : (
               <Button

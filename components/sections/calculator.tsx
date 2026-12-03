@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { Plus, X, ArrowRight, Lock, Sparkles, Info } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -1049,7 +1048,6 @@ function PaywallModal({
   const [error, setError] = useState<string | null>(null);
   const session = useSession();
   const offer = getLifetimeOffer();
-  const router = useRouter();
   const autoStartedRef = useRef(false);
 
   // Hand off to /api/checkout, which creates a Stripe Checkout Session and
@@ -1113,7 +1111,7 @@ function PaywallModal({
     }
     if (session.status === "anon") {
       const resumePath = buildLifetimeResumePath("calculator_paywall");
-      router.push(`/login?next=${encodeURIComponent(resumePath)}`);
+      window.location.assign(`/login?next=${encodeURIComponent(resumePath)}`);
       return;
     }
 
@@ -1132,7 +1130,7 @@ function PaywallModal({
       const json = (await res.json()) as { url?: string; error?: string };
       if (res.status === 401) {
         const resumePath = buildLifetimeResumePath("calculator_paywall");
-        router.push(`/login?next=${encodeURIComponent(resumePath)}`);
+        window.location.assign(`/login?next=${encodeURIComponent(resumePath)}`);
         return;
       }
       if (!res.ok || !json.url) {
