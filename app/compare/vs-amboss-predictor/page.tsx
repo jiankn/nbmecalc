@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = {
   title: "NBMEcalc vs AMBOSS: 2026 Comparison",
   description:
-    "Find the official AMBOSS Score Predictor for Step 1 or Step 3 and compare its inputs, results, and access requirements with NBMEcalc.",
+    "Compare NBMEcalc and AMBOSS side by side on access, practice inputs, planning ranges, and published evidence—plus official AMBOSS links for Step 1 and Step 3.",
   keywords: [
     "nbmecalc vs amboss",
     "nbmecalc vs amboss predictor",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "NBMEcalc vs AMBOSS: 2026 Comparison",
     description:
-      "Find AMBOSS's official Step 1 and Step 3 predictors and compare the two tools' inputs, results, and access requirements.",
+      "Side-by-side comparison of NBMEcalc and AMBOSS on access, inputs, ranges, and evidence, plus official Step 1 and Step 3 links.",
     url: "https://nbmecalc.com/compare/vs-amboss-predictor",
     type: "article",
     images: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 };
 
 const competitors = ["NBMEcalc", "AMBOSS Predictor"];
-const REVIEWED_AT = "November 25, 2026";
+const REVIEWED_AT = "December 4, 2026";
 const AMBOSS_PREDICTOR_URL = "https://www.amboss.com/us/score-predictor";
 const AMBOSS_PREDICTOR_HELP_URL =
   "https://support.amboss.com/hc/en-us/articles/25051203159313-USMLE-Score-Predictor";
@@ -64,7 +64,7 @@ export default function VsAmbossPage() {
             url: "https://nbmecalc.com/compare/vs-amboss-predictor",
             author: { "@type": "Organization", name: "NBMEcalc" },
             datePublished: "2026-05-17",
-            dateModified: "2026-11-25",
+            dateModified: "2026-12-04",
           }),
         }}
       />
@@ -72,22 +72,47 @@ export default function VsAmbossPage() {
       <PageHero
         badge="Head-to-head review"
         title="NBMEcalc vs AMBOSS: 2026 Comparison"
-        description="Compare access, practice inputs, score ranges, and published evidence. Find the official AMBOSS tool for Step 1 or Step 3, or open NBMEcalc's converter for a Step 2 Self-Assessment score."
+        description="Side-by-side comparison of access, practice inputs, score ranges, and published evidence. This page compares the two products; to enter a 3-digit AMBOSS Step 2 Self-Assessment score, use our free converter."
         size="md"
       />
+
+      <section className="py-16 lg:py-20 bg-white border-b border-gray-200">
+        <div className="container max-w-5xl">
+          <div className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-5 text-sm leading-relaxed text-gray-700">
+            <strong className="text-gray-950">Review method:</strong> public
+            product information checked {REVIEWED_AT}. A partial mark means
+            support is limited or unclear in the product documentation.
+            This page compares features and access only—to calculate a Step 2
+            planning range from an AMBOSS Self-Assessment score, open the{" "}
+            <Link
+              href="/amboss-converter"
+              data-indexing-context="related"
+              className="font-semibold text-mint-800 underline underline-offset-4"
+            >
+              AMBOSS score predictor for Step 2
+            </Link>
+            .
+          </div>
+          <h2 className="text-3xl lg:text-4xl font-extrabold tracking-tight mb-8">
+            Feature-by-feature
+          </h2>
+          <CompareTable competitors={competitors} rows={rows} />
+        </div>
+      </section>
 
       <section id="amboss-step-1-and-step-3" className="scroll-mt-24 border-b border-gray-200 bg-white py-12 lg:py-16">
         <div className="container max-w-3xl space-y-5">
           <h2 className="text-2xl font-extrabold tracking-tight lg:text-3xl">
-            How to use the AMBOSS Score Predictor for Step 1 or Step 3
+            Official AMBOSS access for Step 1 and Step 3
           </h2>
           <p className="leading-relaxed text-gray-700">
-            AMBOSS offers its own Score Predictor for both exams. Open the{" "}
+            AMBOSS offers its own predictor workflow for both exams inside an
+            active membership. Open the{" "}
             <a href={AMBOSS_PREDICTOR_URL} data-evidence-source="primary" className="font-semibold text-mint-800 underline underline-offset-4">
-              official AMBOSS Score Predictor
+              official AMBOSS product page
             </a>
-            , sign in with an active membership, and set your study objective to the Step
-            you plan to take. AMBOSS requires a target exam date and at least two supported
+            , sign in, and set your study objective to the Step you plan to
+            take. AMBOSS requires a target exam date and at least two supported
             practice results, including one taken within four weeks of that date.
           </p>
           <div className="grid gap-4 sm:grid-cols-2">
@@ -107,36 +132,21 @@ export default function VsAmbossPage() {
               <h3 className="font-extrabold text-gray-950">Step 3</h3>
               <p className="mt-2 text-sm leading-relaxed text-gray-700">
                 AMBOSS lists both UWorld Step 3 self-assessments among its inputs.
-                If you already have one of those reports, the{" "}
-                <Link href="/step-3-predictor#uwsa-step-3" className="font-semibold text-mint-800 underline underline-offset-4">
-                  UWorld Step 3 score guide
+                If you already have one of those reports, use the{" "}
+                <Link href="/step-3-predictor#uwsa-step-3" data-indexing-context="related" className="font-semibold text-mint-800 underline underline-offset-4">
+                  Step 3 score predictor and UWorld guide
                 </Link>{" "}
-                explains which score to use for a separate NBMEcalc estimate.
+                for an independent NBMEcalc estimate.
               </p>
             </div>
           </div>
           <p className="text-sm text-gray-600">
             See the full list of accepted results in the{" "}
             <a href={AMBOSS_PREDICTOR_HELP_URL} data-evidence-source="primary" className="font-semibold text-mint-800 underline underline-offset-4">
-              AMBOSS Score Predictor help guide
+              AMBOSS help center documentation
             </a>
             .
           </p>
-        </div>
-      </section>
-
-      <section className="py-16 lg:py-20 bg-white">
-        <div className="container max-w-5xl">
-          <div className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-5 text-sm leading-relaxed text-gray-700">
-            <strong className="text-gray-950">Review method:</strong> public
-            product information checked {REVIEWED_AT}. A partial mark means
-            support is limited or unclear in the product documentation.
-            The table compares features and access.
-          </div>
-          <h2 className="text-3xl lg:text-4xl font-extrabold tracking-tight mb-8">
-            Feature-by-feature
-          </h2>
-          <CompareTable competitors={competitors} rows={rows} />
         </div>
       </section>
 
@@ -198,9 +208,10 @@ export default function VsAmbossPage() {
             Step 2 result on the{" "}
             <Link
               href="/amboss-converter"
+              data-indexing-context="related"
               className="font-semibold text-mint-700 underline underline-offset-2"
             >
-              NBMEcalc AMBOSS Step 2 converter
+              AMBOSS score predictor for Step 2
             </Link>
             . For several practice tests, use the{" "}
             <Link

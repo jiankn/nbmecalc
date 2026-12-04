@@ -286,15 +286,19 @@ export default async function BlogPostPage({
         <section className="py-12 bg-mint-50/40">
           <div className="container max-w-3xl text-center">
             <h2 className="text-2xl lg:text-3xl font-extrabold tracking-tight mb-3">
-              Ready to predict your Step score?
+              {p.cta?.heading ?? "Ready to predict your Step score?"}
             </h2>
             <p className="text-gray-600 mb-6 max-w-xl mx-auto">
-              Free, no signup. Combine compatible practice inputs and read an
-              independent planning range before deciding whether a full report
-              would help.
+              {p.cta?.description ??
+                "Free, no signup. Combine compatible practice inputs and read an independent planning range before deciding whether a full report would help."}
             </p>
             <Button size="lg" asChild>
-              <Link href="/#calculator">Run the calculator</Link>
+              <Link
+                href={p.cta?.href ?? "/#calculator"}
+                data-indexing-context="related"
+              >
+                {p.cta?.label ?? "Run the calculator"}
+              </Link>
             </Button>
           </div>
         </section>

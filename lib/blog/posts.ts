@@ -45,6 +45,13 @@ export interface BlogPost {
   body: BlogBlock[];
   /** Primary references used to verify claims in the article. */
   references?: Array<{ label: string; href: string }>;
+  /** Optional topic-matched tool CTA shown below the article instead of the generic homepage fallback. */
+  cta?: {
+    heading: string;
+    description: string;
+    label: string;
+    href: string;
+  };
   /**
    * When true the post page emits `<meta robots="noindex,follow">` and is
    * excluded from the XML sitemap. Production routes return 404 until the
@@ -106,6 +113,327 @@ export type BlogBlock =
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "which-cms-forms-to-do-for-step-2",
+    title: "Which CMS Forms Should You Do for Step 2 CK? A Priority Guide",
+    description:
+      "Most students do not need every CMS form. Learn which Clinical Science Mastery Series subjects matter most under USMLE's Step 2 CK weighting, when to take them, and when to switch back to comprehensive NBME forms.",
+    publishedAt: "2026-12-04",
+    reviewedAt: "2026-12-04",
+    author: "NBMEcalc Editorial Team",
+    category: "step-2-tips",
+    tags: ["cms-forms", "step-2-ck", "study-plan", "nbme"],
+    readingTime: 7,
+    cta: {
+      heading: "Check all 8 CMS subjects, format, and MyNBME lookup steps",
+      description:
+        "See the full Clinical Science Mastery Series overview, the 50-question 75-minute format, current $21 pricing, and how to check available forms.",
+      label: "Open CMS forms for Step 2 CK",
+      href: "/cms-forms-step-2-ck",
+    },
+    body: [
+      {
+        type: "p",
+        text: "Short answer: do not try to finish every CMS form before Step 2 CK. Pick one or two subjects where a recent comprehensive assessment or clerkship report shows a clear gap, starting with broadly tested areas such as Medicine, Pediatrics, and OB/GYN. Use the <a href=\"/cms-forms-step-2-ck\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">CMS forms for Step 2 CK</a> page to verify which forms NBME currently sells in MyNBME, and return to comprehensive CCSSA forms to judge overall exam readiness.",
+      },
+      {
+        type: "h2",
+        text: "Start with USMLE Step 2 CK subject weighting, not completionism",
+      },
+      {
+        type: "p",
+        text: "NBME sells Clinical Science Mastery Series (CMS) self-assessments in eight subjects, at 50 questions and 75 minutes per form. Treating all eight subjects equally during dedicated Step 2 CK study wastes time because USMLE does not weight them equally. Under the current <a href=\"/blog/step-2-ck-subject-weighting-explained\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK subject weighting</a> ranges, Medicine accounts for more than half of exam classifications, while narrower areas carry smaller ranges.",
+      },
+      {
+        type: "table",
+        headers: ["CMS subject", "Official Step 2 CK clinical-science range", "When to prioritize a CMS form"],
+        rows: [
+          ["Medicine", "55–65%", "First stop if internal medicine is below your target on a recent CCSSA or error log"],
+          ["Pediatrics", "17–27%", "High payoff when pediatric age-specific management or screening questions keep costing points"],
+          ["Obstetrics & Gynecology", "10–20%", "Useful if pregnancy, labor, or gynecology algorithms feel rusty after an earlier rotation"],
+          ["Psychiatry", "10–15%", "Quick, focused reinforcement when diagnostic criteria or pharmacotherapy errors repeat"],
+          ["Surgery", "5–15%", "Prioritize if trauma, perioperative care, or acute abdomen workups are weak"],
+          ["Family Medicine", "Spans Medicine, Peds, OB/GYN & prevention", "Helpful for ambulatory screening, vaccines, and preventive care gaps"],
+          ["Emergency Medicine", "Spans acute stabilization across systems", "Take when next-best-step stabilization and triage questions slow you down"],
+          ["Clinical Neurology", "Covered under Nervous System (5–10%)", "Targeted use only if stroke, localization, or seizure management is a documented weak spot"],
+        ],
+        caption: "Clinical-science ranges from USMLE Step 2 CK Content Outline (totals exceed 100% because items can map to more than one science). Subject list from NBME Clinical Science Mastery Series page, checked December 4, 2026.",
+      },
+      {
+        type: "callout",
+        tone: "info",
+        text: "NBME states that multiple CMS forms are available in each subject, without publishing a fixed total across all eight areas. Always check the current form list inside the MyNBME portal—our <a href=\"/cms-forms-step-2-ck\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">CMS forms for Step 2 CK guide</a> walks through that check step by step.",
+      },
+      {
+        type: "h2",
+        text: "Should you take CMS forms during clerkships or dedicated Step 2 CK prep?",
+      },
+      {
+        type: "p",
+        text: "The decision changes depending on where you are in your schedule:",
+      },
+      {
+        type: "ul",
+        items: [
+          "During clinical clerkships: CMS forms align directly with NBME Clinical Science Subject Exams (shelf exams). Taking one or two forms in the matching subject during the final week of a rotation gives you official NBME wording and timing practice. See <a href=\"/blog/nbme-shelf-exams-explained\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">NBME shelf exams explained</a> for how shelf EPC scores work.",
+          "During dedicated Step 2 CK study (4–8 weeks out): use CMS forms selectively as targeted drills, not as your primary readiness yardstick. Take a comprehensive CCSSA first, inspect the content-area bars, and add 1 to 2 CMS forms only in subjects that are both broadly represented and weak on your report.",
+          "In the final 10–14 days before Step 2 CK: prioritize fresh comprehensive assessments from the <a href=\"/nbme-forms-step-2-ck\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK NBME forms planner</a> and the official Free 120 over extra single-subject CMS forms.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How many CMS forms are enough?",
+      },
+      {
+        type: "p",
+        text: "There is no universal target count. Taking 20 CMS forms without reviewing why you missed each question produces less gain than completing 4 targeted forms and closing the underlying clinical reasoning gaps. A practical rule for dedicated study is to budget one 50-question CMS form for a flagged weak subject, review all 50 items thoroughly, and only buy a second form in that same subject if your error log still shows an unresolved pattern.",
+      },
+      {
+        type: "h2",
+        text: "How to read a CMS result without misusing it",
+      },
+      {
+        type: "p",
+        text: "A CMS report prints a 1–30 total score and an approximate corresponding Subject Exam score in the official PDF. It does not produce an overall Step 2 CK three-digit score. Use our <a href=\"/cms-converter\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">CMS score conversion guide</a> to interpret the native 1–30 scale and its shelf-exam equivalent accurately, then keep your Step 2 CK readiness tracking inside comprehensive assessments.",
+      },
+      {
+        type: "h2",
+        text: "A four-step CMS workflow during dedicated study",
+      },
+      {
+        type: "ol",
+        items: [
+          "Take a comprehensive NBME CCSSA and convert or review your baseline with the <a href=\"/nbme-score-conversion\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">NBME score conversion calculator</a>.",
+          "Pick one or two weak subjects with meaningful Step 2 CK weight (most commonly Medicine, Pediatrics, or OB/GYN) and verify current form availability using the <a href=\"/cms-forms-step-2-ck\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">CMS forms guide</a>.",
+          "Take the 50-question form timed (75 minutes), categorize every miss by physician task (diagnosis, next diagnostic test, management, or safety), and review NBME's explanation.",
+          "Return to your next comprehensive CCSSA, UWSA, or Free 120 and combine those comprehensive results in the <a href=\"/step-2-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK score predictor</a> to check whether your overall planning range moved.",
+        ],
+      },
+      {
+        type: "callout",
+        tone: "warning",
+        text: "Avoid treating high scores on isolated CMS forms as proof that you are ready to sit for Step 2 CK. Single-subject blocks remove the mental context switching of a 9-hour comprehensive exam.",
+      },
+    ],
+    references: [
+      {
+        label: "NBME — Clinical Science Mastery Series overview",
+        href: "https://www.nbme.org/examinees/self-assessments/clinical-science-mastery-series/",
+      },
+      {
+        label: "USMLE — Step 2 CK content outline and clinical-science weighting",
+        href: "https://www.usmle.org/exam-resources/step-2-ck-materials/step-2-ck-content-outline-specifications",
+      },
+      {
+        label: "NBME — INSIGHTS User Guide (score reports and subject exam correspondence)",
+        href: "https://www.nbme.org/sites/default/files/2024-01/INSIGHTS_User_Guide.pdf",
+      },
+    ],
+  },
+  {
+    slug: "how-accurate-is-amboss-score-predictor-step-2",
+    title: "How Accurate Is the AMBOSS Score Predictor for Step 2 CK?",
+    description:
+      "Separate the AMBOSS Step 2 Self-Assessment score from the AMBOSS Score Predictor tool, see what AMBOSS officially discloses about inputs and limits, and learn how to weigh AMBOSS alongside NBME CCSSA forms.",
+    publishedAt: "2026-12-04",
+    reviewedAt: "2026-12-04",
+    author: "NBMEcalc Editorial Team",
+    category: "score-conversion",
+    tags: ["amboss", "step-2-ck", "score-predictor", "accuracy"],
+    readingTime: 7,
+    cta: {
+      heading: "Enter your 3-digit AMBOSS Step 2 Self-Assessment score",
+      description:
+        "See your AMBOSS Step 2 result inside an independent planning range, or combine it with recent NBME CCSSA and Free 120 scores.",
+      label: "Open AMBOSS Step 2 score predictor",
+      href: "/amboss-converter",
+    },
+    body: [
+      {
+        type: "p",
+        text: "Short answer: neither AMBOSS nor independent calculators publish an external, peer-reviewed holdout validation study proving a single universal error margin for every student. What AMBOSS does disclose is that its Score Predictor requires a target exam date and at least two supported practice assessments (including one within four weeks of test day), and outputs a score range rather than a guaranteed point score. If you already have a 3-digit AMBOSS Step 2 Self-Assessment result, you can review it in our free <a href=\"/amboss-converter\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">AMBOSS score predictor for Step 2</a> alongside your recent NBMEs.",
+      },
+      {
+        type: "h2",
+        text: "First, separate two AMBOSS products students often mix up",
+      },
+      {
+        type: "p",
+        text: "Many online threads ask whether \"AMBOSS overpredicts or underpredicts\" without clarifying which tool produced the number. AMBOSS offers two distinct Step 2 assessment features, and mixing them leads to wrong conclusions:",
+      },
+      {
+        type: "table",
+        headers: ["Feature", "AMBOSS Step 2 Self-Assessment", "AMBOSS Score Predictor"],
+        rows: [
+          ["What it is", "A timed practice exam sold/offered by AMBOSS", "A multi-exam forecasting tool inside an active AMBOSS membership"],
+          ["What you receive", "A 3-digit self-assessment score report plus topic feedback", "A predicted score range and passing likelihood"],
+          ["Inputs required", "Your performance on that single AMBOSS exam", "Target exam date plus at least 2 supported practice results (1 within 4 weeks)"],
+          ["Best way to use it on NBMEcalc", "Enter the 3-digit report score on our AMBOSS Step 2 converter", "Compare access, inputs, and workflow on our NBMEcalc vs AMBOSS page"],
+        ],
+        caption: "Based on AMBOSS public Step 2 Self-Assessment and Score Predictor help documentation, checked December 4, 2026.",
+      },
+      {
+        type: "h2",
+        text: "Why any single AMBOSS score has wider uncertainty than an NBME trend",
+      },
+      {
+        type: "p",
+        text: "Student discussions often debate whether AMBOSS runs slightly lower or higher than official NBME CCSSA forms, yet individual anecdotes swing in both directions. Four practical factors explain why one standalone third-party score is noisy:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Question-style familiarity: students who spend months inside the AMBOSS Qbank often read AMBOSS vignettes faster and recognize its framing patterns more easily than students seeing AMBOSS for the first time.",
+          "Timing in dedicated study: an assessment taken five weeks before exam day measures a very different knowledge state than one taken five days before exam day.",
+          "Item authorship: AMBOSS writes original questions modeled on USMLE content, whereas NBME CCSSA forms and the official Free 120 are written by the exam program itself.",
+          "Sample-size noise: any single exam has measurement error; USMLE's own official score interpretation guidelines emphasize standard error of measurement around real exam scores.",
+        ],
+      },
+      {
+        type: "callout",
+        tone: "info",
+        text: "In NBMEcalc's model, an AMBOSS Step 2 Self-Assessment 3-digit score is kept unchanged as your input and given a lower internal source weight than recent official NBME CCSSA forms when you combine multiple tests. Read our <a href=\"/methodology\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">methodology</a> and <a href=\"/validation\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">validation status</a> for full transparency.",
+      },
+      {
+        type: "h2",
+        text: "How to handle disagreements between AMBOSS and NBME CCSSA",
+      },
+      {
+        type: "ol",
+        items: [
+          "If AMBOSS is higher than your recent NBME CCSSA forms: do not average upward and assume the higher score is true. Check whether you took the NBME earlier in dedicated study, or whether NBME's clinical vignettes exposed gaps that Qbank-style stems did not.",
+          "If AMBOSS is lower than your recent NBME CCSSA forms: check whether you entered the 3-digit score (not percent correct or percentile), review the missed domains, and confirm with a fresh official NBME form or Free 120 before changing your test date.",
+          "If AMBOSS, two recent CCSSAs, and Free 120 all cluster within a narrow band: you have converging evidence across independent question writers, which is far more reliable than any single predictor.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Choosing between AMBOSS's predictor and NBMEcalc",
+      },
+      {
+        type: "p",
+        text: "If you already pay for an AMBOSS membership and want predictions connected to its Qbank study plans, AMBOSS's built-in predictor is convenient—and it also supports Step 1 and Step 3 workflows inside your account. If you want a free, no-login tool where the source weighting and limitations are published openly, enter your 3-digit AMBOSS result on the <a href=\"/amboss-converter\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">AMBOSS score predictor for Step 2</a> or combine it with NBME CCSSA, UWSA, and Free 120 scores in the <a href=\"/step-2-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK score predictor</a>.",
+      },
+      {
+        type: "p",
+        text: "Still deciding between platforms? Read our <a href=\"/compare/vs-amboss-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">NBMEcalc vs AMBOSS comparison</a> for a feature-by-feature breakdown, or see <a href=\"/blog/amboss-vs-uworld-which-qbank-wins\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">AMBOSS vs UWorld for Step 2 CK</a> if you are comparing QBanks.",
+      },
+    ],
+    references: [
+      {
+        label: "AMBOSS — USMLE Score Predictor product page",
+        href: "https://www.amboss.com/us/score-predictor",
+      },
+      {
+        label: "AMBOSS Help Center — USMLE Score Predictor requirements and accepted inputs",
+        href: "https://support.amboss.com/hc/en-us/articles/25051203159313-USMLE-Score-Predictor",
+      },
+      {
+        label: "AMBOSS — Step 2 CK Self-Assessment overview",
+        href: "https://www.amboss.com/us/usmle/self-assessment/step2",
+      },
+      {
+        label: "USMLE — Score Interpretation Guidelines and Standard Error of Measurement",
+        href: "https://www.usmle.org/scores-transcripts/examination-results-and-scoring",
+      },
+    ],
+  },
+  {
+    slug: "step-3-practice-exams-guide",
+    title: "Step 3 Practice Exams: UWSA 1 & 2, Free 137, and NBME CCMSA 6–8",
+    description:
+      "Compare every major USMLE Step 3 practice exam—UWSA 1 and 2, USMLE Free 137 sample questions, NBME CCMSA Forms 6, 7, and 8, and official CCS cases—plus how to sequence them during residency.",
+    publishedAt: "2026-12-04",
+    reviewedAt: "2026-12-04",
+    author: "NBMEcalc Editorial Team",
+    category: "study-plans",
+    tags: ["step-3", "practice-exams", "uwsa", "ccmsa", "free-137"],
+    readingTime: 8,
+    cta: {
+      heading: "Turn your Step 3 practice scores into a planning range",
+      description:
+        "Combine UWSA Step 3 and Free 120/137 results in our free Step 3 score predictor, or check how to read NBME 6, 7, and 8 CCMSA reports.",
+      label: "Open Step 3 score predictor",
+      href: "/step-3-predictor",
+    },
+    body: [
+      {
+        type: "p",
+        text: "Short answer: most Step 3 examinees do not have weeks of dedicated study during residency, so every practice test has to earn its time. Use UWorld Self-Assessments (UWSA 1 and 2) and USMLE's official Step 3 sample questions (often called Free 137) to gauge multiple-choice readiness, use NBME CCMSA Forms 6, 7, or 8 strictly as diagnostic topic checks on their 10–800 scale, and practice all six official CCS cases separately. When you have UWSA or sample-question results ready, run them through our free <a href=\"/step-3-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 score predictor</a>.",
+      },
+      {
+        type: "h2",
+        text: "All four Step 3 practice exam types compared",
+      },
+      {
+        type: "table",
+        headers: ["Practice exam", "Score scale reported", "What it is best used for", "Can it feed NBMEcalc's Step 3 predictor?"],
+        rows: [
+          ["UWSA 1 & UWSA 2 (Step 3)", "3-digit approximate Step 3 score", "Structured multiple-choice benchmark with detailed explanations", "Yes — enter the 3-digit report score"],
+          ["USMLE Step 3 Sample Questions (Free 137)", "Raw percent correct", "Rehearsing official USMLE wording, biostats abstracts, and drug ads close to test day", "Yes — enter percent correct in the sample/Free 120 field"],
+          ["NBME CCMSA (Forms 6, 7 & 8)", "10–800 Assessment Score (mean 500, SD 100)", "Identifying weak clinical content areas with NBME-authored items", "No — NBME states CCMSA is diagnostic, not a Step 3 score prediction"],
+          ["USMLE Official CCS Practice Cases (6 cases)", "Written scoring feedback (no 3-digit score)", "Mastering the Day 2 case-simulation software, order sheet, and clock mechanics", "No — CCS must be evaluated separately from MCQ scores"],
+        ],
+        caption: "Compiled from USMLE Step 3 practice materials, NBME CCMSA documentation, and UWorld Step 3 product pages, checked December 4, 2026.",
+      },
+      {
+        type: "h2",
+        text: "Why NBME 6, 7, and 8 (CCMSA) work differently from Step 2 NBMEs",
+      },
+      {
+        type: "p",
+        text: "A common mistake for residents coming off Step 2 CK is expecting NBME Step 3 self-assessments to print a three-digit Step 3 score. Current NBME CCMSA reports (Forms 6, 7, and 8) use a 10–800 Assessment Score with a reference mean of 500 and standard deviation of 100, and NBME explicitly states that CCMSA is intended to identify strengths and weaknesses rather than predict Step 3 performance. Do not type a CCMSA number into a 1–300 predictor field; instead, follow the <a href=\"/step-3-predictor#ccmsa-conversion\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">NBME 6, 7, and 8 Step 3 score guide</a> to read the official report correctly.",
+      },
+      {
+        type: "h2",
+        text: "A realistic practice-exam sequence for busy residents",
+      },
+      {
+        type: "p",
+        text: "Because Step 3 is a two-day exam totaling 412 multiple-choice questions plus 13–14 CCS cases (see the full <a href=\"/blog/step-3-exam-format\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 exam format guide</a>), pacing matters as much as raw knowledge. Here is a practical sequence that fits around clinical shifts:",
+      },
+      {
+        type: "ol",
+        items: [
+          "3–4 weeks before Day 1: take UWSA 1 (or an NBME CCMSA form if you want pure NBME-style topic diagnosis first) to establish your baseline and surface Day 1 biostatistics and foundational-science gaps.",
+          "2–3 weeks before Day 1: work through all six official USMLE CCS practice cases on a desktop or laptop so the software mechanics become automatic. Use our <a href=\"/blog/step-3-ccs-cases-complete-walkthrough\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 CCS cases walkthrough</a> to check the exact scoring rules.",
+          "10–14 days before Day 1: take UWSA 2 under timed conditions and enter both UWSA results into the <a href=\"/step-3-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 score predictor</a> to check your margin above the passing score of 200.",
+          "5–7 days before Day 1: complete the official USMLE Step 3 sample questions (Free 137) to rehearse exact Day 1 abstract/drug-ad phrasing and Day 2 management stems, then add your percentage to your planning range.",
+        ],
+      },
+      {
+        type: "callout",
+        tone: "warning",
+        text: "Passing Step 3 requires a minimum score of 200 (reaffirmed by USMLE in November 2026), and Day 2 CCS cases count toward that total. No MCQ-only predictor measures CCS performance—make sure both sides are ready before locking in test dates.",
+      },
+      {
+        type: "h2",
+        text: "What to check after your practice tests and exam days",
+      },
+      {
+        type: "p",
+        text: "Once you have a predicted range or an official three-digit score, look up where it ranks in the official norm table with the <a href=\"/step-3-percentile\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 percentile calculator</a>. After Day 2 finishes, use the <a href=\"/usmle-score-release-dates\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">USMLE score release dates calculator</a> to estimate which Wednesday your score report is likely to post.",
+      },
+    ],
+    references: [
+      {
+        label: "USMLE — Step 3 sample test questions and practice materials",
+        href: "https://www.usmle.org/prepare-your-exam/step-3-materials/step-3-sample-test-questions",
+      },
+      {
+        label: "NBME — Comprehensive Clinical Medicine Self-Assessment (CCMSA)",
+        href: "https://www.nbme.org/examinees/self-assessments/comprehensive-clinical-medicine-self-assessment",
+      },
+      {
+        label: "USMLE — Step 3 exam content and test format",
+        href: "https://www.usmle.org/step-exams/step-3/step-3-exam-content",
+      },
+      {
+        label: "USMLE — November 2026 decision keeping the Step 3 passing score at 200",
+        href: "https://www.usmle.org/no-change-step-3-minimum-passing-standard",
+      },
+    ],
+  },
+  {
     slug: "usmle-score-report-and-transcript",
     title: "USMLE Score Report vs Transcript: How to Read and Send Yours",
     description:
@@ -116,6 +444,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "score-conversion",
     tags: ["usmle", "score-report", "transcript", "eras"],
     readingTime: 7,
+    cta: {
+      heading: "Check where your score sits in the official norm table",
+      description:
+        "USMLE score reports do not print a percentile. Look up a 3-digit Step 2 CK score against the current USMLE score interpretation guidelines.",
+      label: "Open Step 2 CK percentile calculator",
+      href: "/step-2-ck-percentile",
+    },
     body: [
       {
         type: "p",
@@ -235,6 +570,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "step-2-tips",
     tags: ["shelf-exam", "nbme", "clerkship", "score-report"],
     readingTime: 7,
+    cta: {
+      heading: "Planning which CMS forms to take for your rotation?",
+      description:
+        "See all 8 Clinical Science Mastery Series subjects, the 50-question format, current $21 price, and how to check available forms in MyNBME.",
+      label: "Open CMS forms guide for Step 2 CK",
+      href: "/cms-forms-step-2-ck",
+    },
     body: [
       {
         type: "p",
@@ -366,6 +708,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "score-conversion",
     tags: ["cbse", "ccse", "nbme", "score-report"],
     readingTime: 7,
+    cta: {
+      heading: "Convert a Step 2 CK NBME practice score",
+      description:
+        "Estimate a 3-digit Step 2 CK score from NBME CCSSA percent correct, with likely range, 2026 percentile, and the 218 passing line.",
+      label: "Open NBME score conversion",
+      href: "/nbme-score-conversion",
+    },
     body: [
       {
         type: "p",
@@ -492,6 +841,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "study-plans",
     tags: ["step-3", "exam-format", "question-count", "test-day"],
     readingTime: 7,
+    cta: {
+      heading: "Ready to estimate your Step 3 score?",
+      description:
+        "Combine UWSA Step 3 and Free 120 results in an independent Step 3 planning range, or check how to read NBME 6, 7, and 8 CCMSA reports.",
+      label: "Open Step 3 score predictor",
+      href: "/step-3-predictor",
+    },
     body: [
       {
         type: "p",
@@ -557,7 +913,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: "h2", text: "How is Step 3 scored?" },
       {
         type: "p",
-        text: "You receive one three-digit score for the whole exam, and the minimum passing score is 200. Both days count toward that score, although USMLE notes that the score report and transcript show only the first day of testing. Results usually arrive within four weeks, but USMLE advises allowing at least eight weeks.",
+        text: "You receive one three-digit score for the whole exam, and the minimum passing score is 200. Both days count toward that score, although USMLE notes that the score report and transcript show only the first day of testing. Results usually arrive within four weeks, but USMLE advises allowing at least eight weeks. Before test day, you can run UWSA Step 3 and sample-question scores through the <a href=\"/step-3-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 score predictor</a> to check an independent planning range.",
       },
       {
         type: "callout",
@@ -571,7 +927,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "To estimate where you stand, enter UWSA Step 3 and Free 120 results in the <a href=\"/step-3-predictor\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 score predictor</a>. If you already have a score, the <a href=\"/step-3-percentile\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 percentile calculator</a> shows where it ranks in the official norm table, and the <a href=\"/usmle-score-release-dates\" class=\"font-semibold text-mint-700 underline underline-offset-4\">USMLE score release dates</a> guide estimates when your result will arrive.",
+        text: "To estimate where you stand, enter UWSA Step 3 and Free 120 results in the <a href=\"/step-3-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 score predictor</a> (which also explains how to read NBME 6, 7, and 8 CCMSA reports). If you already have a score, the <a href=\"/step-3-percentile\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 percentile calculator</a> shows where it ranks in the official norm table, and the <a href=\"/usmle-score-release-dates\" class=\"font-semibold text-mint-700 underline underline-offset-4\">USMLE score release dates</a> guide estimates when your result will arrive.",
       },
       { type: "h2", text: "How to plan for two test days" },
       {
@@ -604,6 +960,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "step-1-tips",
     tags: ["step-1", "exam-format", "question-count", "test-day"],
     readingTime: 6,
+    cta: {
+      heading: "Check your Step 1 pass readiness",
+      description:
+        "Combine compatible UWSA Step 1 and Free 120 scores in our free Step 1 predictor, or verify an NBME CBSSA report against the low-pass band.",
+      label: "Open Step 1 predictor",
+      href: "/step-1-predictor",
+    },
     body: [
       {
         type: "p",
@@ -727,11 +1090,19 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "Step 2 CK now has sixteen 30-minute blocks of up to 20 questions (from May 7, 2026). See the old vs new format, time per question, break time, and what USMLE says about unscored items.",
     publishedAt: "2026-09-29",
-    reviewedAt: "2026-09-29",
+    updatedAt: "2026-12-04",
+    reviewedAt: "2026-12-04",
     author: "NBMEcalc Editorial Team",
     category: "step-2-tips",
     tags: ["step-2-ck", "exam-format", "question-count", "unscored-items"],
     readingTime: 6,
+    cta: {
+      heading: "Estimate your Step 2 CK score from practice tests",
+      description:
+        "Combine NBME CCSSA forms, UWSA, Free 120, and AMBOSS results into one free Step 2 CK planning range with explicit uncertainty bounds.",
+      label: "Open Step 2 CK score predictor",
+      href: "/step-2-predictor",
+    },
     body: [
       {
         type: "p",
@@ -796,13 +1167,13 @@ export const BLOG_POSTS: BlogPost[] = [
           "Match the new rhythm: practice in 30-minute blocks of about 20 questions, not only 40-question blocks.",
           "Keep your pace near 90 seconds per question and flag long vignettes instead of stalling on them.",
           "Plan breaks across 16 blocks rather than 8; decide in advance after which blocks you will stop.",
-          "NBME moved its comprehensive self-assessments to a Step-style interface on June 8, 2026, so recent NBME forms are the closest rehearsal of the new screen layout.",
+          "NBME moved its comprehensive self-assessments to a Step-style interface on June 8, 2026, so recent NBME forms are the closest rehearsal of the new screen layout. If you need subject-level practice for a weak rotation, see the <a href=\"/cms-forms-step-2-ck\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">CMS forms for Step 2 CK</a> guide.",
         ],
       },
       { type: "h2", text: "Turn a practice score into a Step 2 CK estimate" },
       {
         type: "p",
-        text: "Once you have a practice result, the NBME percent-correct converter estimates a Step 2 CK score from any CCSSA form, and the percentile calculator shows where that score ranks in the official 2026 USMLE norm table. The passing score is 218.",
+        text: "Once you have a practice result, the <a href=\"/nbme-score-conversion\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">NBME score conversion calculator</a> estimates a Step 2 CK score from CCSSA percent correct, the <a href=\"/step-2-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK score predictor</a> combines multiple practice tests into one planning range, and the <a href=\"/step-2-ck-percentile\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK percentile calculator</a> shows where that score ranks in the official 2026 USMLE norm table. The passing score is 218.",
       },
       {
         type: "p",
@@ -822,11 +1193,19 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "A source-backed guide to reading current CBSSA and CCSSA score reports without mixing Step 1 EPC, Step 2 CK total scores, score ranges, or pass probabilities.",
     publishedAt: "2026-05-12",
-    updatedAt: "2026-08-09",
+    updatedAt: "2026-12-04",
+    reviewedAt: "2026-12-04",
     author: "NBMEcalc Editorial Team",
     category: "score-conversion",
     tags: ["nbme", "score-report", "step-1", "step-2-ck"],
     readingTime: 7,
+    cta: {
+      heading: "Match your NBME assessment family to the right tool",
+      description:
+        "See which calculator or readiness workflow fits CBSSA, CCSSA, CCMSA, and CMS score reports without mixing incompatible scales.",
+      label: "Open NBME self-assessment guide",
+      href: "/nbme-calculator",
+    },
     body: [
       {
         type: "p",
@@ -839,10 +1218,10 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "CBSSA: comprehensive basic science self-assessment used for Step 1 readiness.",
-          "CCSSA: comprehensive clinical science self-assessment used for Step 2 CK readiness.",
-          "CCMSA: comprehensive clinical medicine self-assessment used for Step 3 preparation.",
-          "Clinical Science Mastery Series: subject-level forms that should not be treated as comprehensive CCSSA scores.",
+          "CBSSA: comprehensive basic science self-assessment used for Step 1 readiness (see the <a href=\"/nbme-step-1-score-conversion\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">NBME Step 1 score conversion guide</a>).",
+          "CCSSA: comprehensive clinical science self-assessment used for Step 2 CK readiness (see the <a href=\"/nbme-score-conversion\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">NBME Step 2 CK score conversion calculator</a>).",
+          "CCMSA: comprehensive clinical medicine self-assessment used for Step 3 preparation (see the <a href=\"/step-3-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 3 score predictor and NBME 6, 7, 8 CCMSA guide</a>).",
+          "Clinical Science Mastery Series: subject-level forms that should not be treated as comprehensive CCSSA scores (see the <a href=\"/cms-forms-step-2-ck\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">CMS forms for Step 2 CK</a> list and <a href=\"/cms-converter\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">CMS score conversion guide</a>).",
         ],
       },
       {
@@ -913,7 +1292,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "success",
-        text: "Use NBMEcalc after you have identified the correct assessment family and score scale. The calculator's range is an independent planning heuristic, not an official NBME interval.",
+        text: "Use the <a href=\"/nbme-calculator\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">NBME self-assessment calculator</a> after you have identified the correct assessment family and score scale, and check the <a href=\"/methodology\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">methodology</a> before acting on any planning range.",
       },
     ],
     references: [
@@ -1569,12 +1948,19 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "Use the official USMLE system, physician-task, and clinical-science ranges to prioritize Step 2 CK review without inventing a fixed topic list.",
     publishedAt: "2026-05-22",
-    updatedAt: "2026-08-09",
-    reviewedAt: "2026-08-09",
+    updatedAt: "2026-12-04",
+    reviewedAt: "2026-12-04",
     author: "NBMEcalc Editorial Team",
     category: "step-2-tips",
     tags: ["step-2-ck", "subjects", "study-plan"],
     readingTime: 8,
+    cta: {
+      heading: "Match weak Step 2 CK subjects to the right CMS forms",
+      description:
+        "See all 8 Clinical Science Mastery Series subjects, the 50-question format, and how to use targeted CMS forms without replacing a comprehensive CCSSA.",
+      label: "Open CMS forms for Step 2 CK",
+      href: "/cms-forms-step-2-ck",
+    },
     body: [
       {
         type: "p",
@@ -1631,9 +2017,9 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "Use the Step 2 CK predictor to compare recent comprehensive assessments.",
-          "Use the CMS score guide only for subject-level context; a CMS form is not a substitute for a comprehensive CCSSA.",
-          "Read the methodology before treating an internal planning range as an official score forecast.",
+          "Use the <a href=\"/step-2-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK score predictor</a> to compare recent comprehensive assessments.",
+          "Browse the <a href=\"/cms-forms-step-2-ck\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">CMS forms for Step 2 CK</a> when a weak subject needs focused practice, and use the <a href=\"/cms-converter\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">CMS score conversion guide</a> only for subject-level context—a CMS form is not a substitute for a comprehensive CCSSA.",
+          "Read the <a href=\"/methodology\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">methodology</a> before treating an internal planning range as an official score forecast.",
         ],
       },
     ],
@@ -1654,12 +2040,19 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "A practical USMLE test-day checklist built around the official permit, identification, security, belongings, and break rules.",
     publishedAt: "2026-05-22",
-    updatedAt: "2026-08-09",
-    reviewedAt: "2026-08-09",
+    updatedAt: "2026-12-04",
+    reviewedAt: "2026-12-04",
     author: "NBMEcalc Editorial Team",
     category: "study-plans",
     tags: ["test-day", "step-1", "step-2-ck", "preparation"],
     readingTime: 6,
+    cta: {
+      heading: "Wondering when your USMLE score will come back?",
+      description:
+        "Estimate your likely Wednesday score release window after exam day based on USMLE's published reporting timeline.",
+      label: "Check USMLE score release dates",
+      href: "/usmle-score-release-dates",
+    },
     body: [
       {
         type: "p",
@@ -1697,7 +2090,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "You may leave your testing station for a break only when the break screen is visible. Communication devices may be used only outside the secure testing area during an authorized break. Decide in advance where you will place food, medication, and other permitted personal items, then follow staff instructions on test day.",
+        text: "You may leave your testing station for a break only when the break screen is visible. Communication devices may be used only outside the secure testing area during an authorized break. Decide in advance where you will place food, medication, and other permitted personal items, then follow staff instructions on test day. If you want to double-check block counts and break pools before bed, review the <a href=\"/blog/how-many-questions-on-step-1\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 1 exam format</a> or <a href=\"/blog/how-many-questions-on-step-2-ck\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK exam format</a> guide.",
       },
       {
         type: "h2",
@@ -1729,7 +2122,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "success",
-        text: "A good checklist does not predict your score. It prevents an avoidable permit, identification, timing, belongings, or break-rule problem from becoming the story of test day.",
+        text: "A good checklist does not predict your score. It prevents an avoidable permit, identification, timing, belongings, or break-rule problem from becoming the story of test day. Once you walk out of the test center, use the <a href=\"/usmle-score-release-dates\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">USMLE score release dates calculator</a> to estimate when your score report will post.",
       },
     ],
     references: [
@@ -1749,12 +2142,19 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "Compare the Step 2 CK features each product currently documents, then choose by study workflow, remaining time, and the resources you already own.",
     publishedAt: "2026-05-22",
-    updatedAt: "2026-08-09",
-    reviewedAt: "2026-08-09",
+    updatedAt: "2026-12-04",
+    reviewedAt: "2026-12-04",
     author: "NBMEcalc Editorial Team",
     category: "study-plans",
     tags: ["amboss", "uworld", "qbank", "step-2-ck"],
     readingTime: 9,
+    cta: {
+      heading: "Already have an AMBOSS Step 2 Self-Assessment score?",
+      description:
+        "Enter your 3-digit AMBOSS Step 2 result to view an independent planning range—or combine it with NBME CCSSA and Free 120 scores.",
+      label: "Open AMBOSS Step 2 score predictor",
+      href: "/amboss-converter",
+    },
     body: [
       {
         type: "p",
@@ -1818,7 +2218,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A QBank is primarily a learning resource. For readiness decisions, compare recent assessments from the correct exam family, the official score report, and the uncertainty around any independent estimate. A brand comparison cannot tell you whether you are ready to test.",
+        text: "A QBank is primarily a learning resource. For readiness decisions, compare recent assessments from the correct exam family, the official score report, and the uncertainty around any independent estimate. If you already took an AMBOSS Step 2 Self-Assessment, enter your 3-digit result in the <a href=\"/amboss-converter\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">AMBOSS score predictor for Step 2</a>, or see how AMBOSS's own tool differs in our <a href=\"/compare/vs-amboss-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">NBMEcalc vs AMBOSS comparison</a>. If you are working from UWorld instead, check <a href=\"/uwsa-2-to-step-2\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">UWSA 2 to Step 2 CK conversion</a> or combine all of your practice exams in the <a href=\"/step-2-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK score predictor</a>.",
       },
       {
         type: "callout",
@@ -2089,12 +2489,19 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "Build a Step 2 CK review order from current USMLE system and physician-task ranges instead of an unverifiable list of recalled questions.",
     publishedAt: "2026-05-22",
-    updatedAt: "2026-08-09",
-    reviewedAt: "2026-08-09",
+    updatedAt: "2026-12-04",
+    reviewedAt: "2026-12-04",
     author: "NBMEcalc Editorial Team",
     category: "step-2-tips",
     tags: ["high-yield", "step-2-ck", "study-plan"],
     readingTime: 8,
+    cta: {
+      heading: "Track how your Step 2 CK practice scores trend",
+      description:
+        "Combine recent NBME CCSSA forms, UWSA, and Free 120 scores into one free Step 2 CK planning range as you work through weak areas.",
+      label: "Open Step 2 CK score predictor",
+      href: "/step-2-predictor",
+    },
     body: [
       {
         type: "p",
@@ -2149,9 +2556,9 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "Broad area + weak report signal: schedule a focused question block and review the missed decision type.",
+          "Broad area + weak report signal: schedule a focused question block or targeted <a href=\"/cms-forms-step-2-ck\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">CMS forms for Step 2 CK</a> in that subject, and review the missed decision type.",
           "Narrow area + strong report signal: maintain it, but do not let it displace a broader unresolved weakness.",
-          "Conflicting assessments: do not declare a trend; use another fresh comprehensive signal and review the methodology limitations.",
+          "Conflicting assessments: do not declare a trend; plan another fresh comprehensive form from the <a href=\"/nbme-forms-step-2-ck\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK NBME forms guide</a>, compare them in the <a href=\"/step-2-predictor\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">Step 2 CK score predictor</a>, and review the <a href=\"/methodology\" data-indexing-context=\"related\" class=\"font-semibold text-mint-700 underline underline-offset-4\">methodology</a> limitations.",
         ],
       },
       {
@@ -2196,6 +2603,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "study-plans",
     tags: ["step-3", "ccs", "study-plan"],
     readingTime: 11,
+    cta: {
+      heading: "Estimate the multiple-choice side of your Step 3 score",
+      description:
+        "Enter UWSA Step 3 and Free 120 results in our free Step 3 score predictor, or check how to interpret NBME 6, 7, and 8 CCMSA reports.",
+      label: "Open Step 3 score predictor",
+      href: "/step-3-predictor",
+    },
     body: [
       {
         type: "p",

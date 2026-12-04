@@ -16,9 +16,9 @@ const exampleExams: PracticeExam[] = [
 ];
 const exampleResult = predictPreview(exampleExams, "step3", 14);
 
-const title = "NBME 6, 7 & 8 Step 3 Score Conversion + Free Predictor";
+const title = "Step 3 Score Predictor & NBME 6, 7, 8 Conversion (Free)";
 const description =
-  "Read your NBME 6, 7, or 8 CCMSA report and its 10–800 scale. Use supported UWSA and sample-question results for a separate Step 3 estimate.";
+  "Free USMLE Step 3 score predictor using UWSA Step 3 and Free 120 results—plus how to read NBME 6, 7, and 8 CCMSA 10–800 score reports.";
 
 export const metadata: Metadata = {
   title,
@@ -155,7 +155,7 @@ export default function Step3PredictorPage() {
             offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
             description:
               "Free USMLE Step 3 predictor for residents and IMGs. Estimates a Step 3 score from UWSA and sample-question percentages.",
-            dateModified: "2026-11-25",
+            dateModified: "2026-12-04",
           }),
         }}
       />
@@ -176,8 +176,8 @@ export default function Step3PredictorPage() {
 
       <PageHero
         badge="Predict your two-day exam"
-        title="Step 3 Predictor: NBME 6, 7 & 8 Conversion Limits"
-        description="Combine supported UWSA and sample-question inputs into an independent Step 3 planning estimate. Read current CCMSA diagnostic feedback directly from the official report."
+        title="Step 3 Score Predictor & NBME 6, 7, 8 Guide"
+        description="Combine supported UWSA Step 3 and sample-question inputs into an independent Step 3 planning range. Read current NBME 6, 7, and 8 CCMSA diagnostic reports directly on their 10–800 scale."
         size="md"
       >
         <div className="flex flex-wrap justify-center gap-x-6 gap-y-3 font-semibold text-mint-800">
@@ -523,6 +523,13 @@ export default function Step3PredictorPage() {
               className="text-mint-800 underline underline-offset-4"
             >
               Read the source-checked CCS walkthrough
+            </Link>
+            <Link
+              href="/blog/step-3-practice-exams-guide"
+              data-indexing-context="related"
+              className="text-mint-800 underline underline-offset-4"
+            >
+              Compare Step 3 practice exams (UWSA, Free 137 &amp; CCMSA)
             </Link>
           </div>
         </div>

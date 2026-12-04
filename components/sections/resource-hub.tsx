@@ -48,9 +48,10 @@ export function ResourceHub() {
             . For a Step 3 UWSA or Free 120, use the{" "}
             <Link
               href="/step-3-predictor"
+              data-indexing-context="related"
               className="font-semibold text-mint-700 underline underline-offset-2"
             >
-              Step 3 predictor
+              Step 3 score predictor
             </Link>
             . Have a percent correct from an NBME form? Use the{" "}
             <Link
@@ -59,7 +60,23 @@ export function ResourceHub() {
             >
               NBME score conversion
             </Link>{" "}
-            page. Not sure which assessment family you took? Start with the{" "}
+            page, enter a 3-digit AMBOSS result in the{" "}
+            <Link
+              href="/amboss-converter"
+              data-indexing-context="related"
+              className="font-semibold text-mint-700 underline underline-offset-2"
+            >
+              AMBOSS score predictor for Step 2
+            </Link>
+            , or browse{" "}
+            <Link
+              href="/cms-forms-step-2-ck"
+              data-indexing-context="related"
+              className="font-semibold text-mint-700 underline underline-offset-2"
+            >
+              CMS forms for Step 2 CK
+            </Link>
+            . Not sure which assessment family you took? Start with the{" "}
             <Link
               href="/nbme-calculator"
               className="font-semibold text-mint-700 underline underline-offset-2"

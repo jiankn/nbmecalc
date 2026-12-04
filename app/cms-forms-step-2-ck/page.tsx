@@ -533,7 +533,16 @@ export default function CmsFormsStep2CkPage() {
           <p className="mx-auto mt-3 max-w-2xl leading-relaxed text-gray-300">
             Choose a CMS form for subject practice, interpret its result on the
             subject scale, and return to comprehensive evidence for overall
-            Step 2 CK readiness.
+            Step 2 CK readiness. Need help deciding which subjects to prioritize
+            first? Read our{" "}
+            <Link
+              href="/blog/which-cms-forms-to-do-for-step-2"
+              data-indexing-context="related"
+              className="font-semibold text-mint-300 underline underline-offset-4"
+            >
+              CMS forms priority guide for Step 2 CK
+            </Link>
+            .
           </p>
           <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
             <Button variant="primary" size="lg" asChild>

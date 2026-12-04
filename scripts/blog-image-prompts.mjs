@@ -12,6 +12,21 @@ function detailPrompt(scene) {
 
 const articles = [
   {
+    slug: "which-cms-forms-to-do-for-step-2",
+    summary: `Top-down still life on a light oak desk: eight plain unmarked slim exam booklets in muted mint, cream, charcoal, and slate blue arranged in a neat grid, with two mint-colored booklets gently pulled forward beside a stethoscope and a wooden pencil to visually suggest prioritizing two weak clinical subjects first.`,
+    detail: `A focused medical student at a bright quiet desk near a window sorting eight plain unmarked slim booklets into two neat stacks—two priority mint booklets placed beside a closed unbranded laptop and stethoscope, and the remaining plain cream and charcoal booklets stacked neatly to the side.`,
+  },
+  {
+    slug: "how-accurate-is-amboss-score-predictor-step-2",
+    summary: `Top-down editorial still life on a light oak desk: three plain unmarked translucent acrylic bars (two mint green, one muted blue) converging into a neat corridor around a small brushed brass precision weight on a blank cream desk mat, visually communicating combining multiple practice assessments into one realistic planning range.`,
+    detail: `A thoughtful senior medical student at a sunlit library desk comparing three closed plain unmarked exam folders (two muted mint green, one muted slate blue) laid out next to a closed unbranded laptop and a simple wooden ruler, conveying calm analytical evaluation of multiple practice-exam signals.`,
+  },
+  {
+    slug: "step-3-practice-exams-guide",
+    summary: `Top-down editorial still life on a light oak desk: four distinct plain unmarked study objects arranged in a clean left-to-right timeline—three slim cream booklets, two medium mint folders, one charcoal practice packet, and a simple unmarked analog timer with tick marks only beside a stethoscope, visually representing a structured sequence of Step 3 practice exams.`,
+    detail: `A resident physician in dark navy scrubs sitting at a calm home study desk in warm late-afternoon light, arranging neat stacks of plain unmarked study packets in order beside a stethoscope, a simple mug of tea, and a closed unbranded laptop.`,
+  },
+  {
     slug: "usmle-score-report-and-transcript",
     summary: `Two plain blank sheets side by side on a light oak desk: one single sheet with a simple horizontal bar in mint, and one thicker sealed plain cream envelope beside a small stack of matching sheets, with a laptop closed nearby. The visual communicates a personal result versus an official record sent to others.`,
     detail: `A medical graduate at a home desk in daylight uploads documents on an unbranded laptop whose screen shows only large plain color blocks, with a plain sealed envelope and a single blank sheet with one mint bar beside the keyboard. Organized, confident application preparation.`,

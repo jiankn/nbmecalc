@@ -36,10 +36,13 @@ const remediatedPaths = new Set([
   "/about",
   "/blog",
   "/blog/amboss-vs-uworld-which-qbank-wins",
+  "/blog/how-accurate-is-amboss-score-predictor-step-2",
   "/blog/most-tested-topics-step-2-ck",
   "/blog/night-before-step-exam-what-to-do",
   "/blog/step-2-ck-subject-weighting-explained",
   "/blog/step-3-ccs-cases-complete-walkthrough",
+  "/blog/step-3-practice-exams-guide",
+  "/blog/which-cms-forms-to-do-for-step-2",
   "/compare/vs-predictmystepscore",
   "/cms-forms-step-2-ck",
   "/educators",
@@ -52,10 +55,13 @@ const remediatedPaths = new Set([
 ]);
 const evidenceSensitivePaths = new Set([
   "/blog/amboss-vs-uworld-which-qbank-wins",
+  "/blog/how-accurate-is-amboss-score-predictor-step-2",
   "/blog/most-tested-topics-step-2-ck",
   "/blog/night-before-step-exam-what-to-do",
   "/blog/step-2-ck-subject-weighting-explained",
   "/blog/step-3-ccs-cases-complete-walkthrough",
+  "/blog/step-3-practice-exams-guide",
+  "/blog/which-cms-forms-to-do-for-step-2",
   "/compare/vs-amboss-predictor",
   "/compare/vs-nbcalc",
   "/compare/vs-predictmystepscore",
@@ -85,24 +91,24 @@ const frozenSeo = new Map([
   [
     "/nbme-score-conversion",
     {
-      title: "NBME Score Conversion Step 2: % Correct to Score (Forms 9–16)",
-      description: "Convert NBME CCSSA percent correct to an estimated Step 2 CK score for Forms 9–16, with a conversion chart, likely range, 2026 percentile, and the 218 passing line.",
+      title: "NBME Score Conversion: % Correct to Step 2 CK + Chart",
+      description: "Free NBME score converter: turn a CCSSA percent correct (Forms 9–16) into an estimated Step 2 CK score, with a conversion chart, likely range, 2026 percentile, and the 218 passing line.",
       h1: "NBME Score Conversion: Percent Correct to Step 2 CK Score",
     },
   ],
   [
     "/nbme-calculator",
     {
-      title: "NBME Self-Assessment Guide: Forms & Scores | NBMEcalc",
-      description: "Learn the difference between CBSSA, CCSSA, and CCMSA forms, how to read an NBME score report, and when to use an independent score calculator.",
-      h1: "NBME Self-Assessments: Forms, Scores, and Next Steps",
+      title: "NBME Self-Assessments (2026): Forms, Price, Length & Which to Take",
+      description: "Every NBME self-assessment for Step 1, Step 2 CK, and Step 3 in one table: CBSSA, CCSSA, and CCMSA price, question count, timing, what the score report shows, and which form to take first.",
+      h1: "NBME Self-Assessments: Every Form, Price, and Which to Take",
     },
   ],
   [
     "/step-1-predictor",
     {
       title: "Step 1 Predictor — Pass Probability Calculator (Free) | NBMEcalc",
-      description: "Estimate Step 1 pass readiness from compatible UWSA and Free 120 inputs. For a current NBME CBSSA, use the probability and EPC range on the official report.",
+      description: "Estimate Step 1 pass readiness from a UWSA score. For a current NBME CBSSA, use the probability and EPC range on the official report; for Free 120, use the Free 120 Step 1 readiness check.",
       h1: "Step 1 Predictor: Calculate Your Pass Probability",
     },
   ],
@@ -117,9 +123,9 @@ const frozenSeo = new Map([
   [
     "/step-3-predictor",
     {
-      title: "NBME 6 & 7 Step 3 Score Conversion + Free Step 3 Predictor",
-      description: "Why NBME 6 & 7 (CCMSA) scores don't convert directly to Step 3, what the 10-800 scale means, and a free 3-digit Step 3 estimate from UWSA Step 3 or Free 120.",
-      h1: "Step 3 Predictor: NBME 6 & 7 Conversion Limits",
+      title: "Step 3 Score Predictor & NBME 6, 7, 8 Conversion (Free)",
+      description: "Free USMLE Step 3 score predictor using UWSA Step 3 and Free 120 results—plus how to read NBME 6, 7, and 8 CCMSA 10–800 score reports.",
+      h1: "Step 3 Score Predictor & NBME 6, 7, 8 Guide",
     },
   ],
 ]);
@@ -194,8 +200,8 @@ try {
   ].map((match) => decodeHtml(match[1]));
 
   if (sitemapUrls.length === 0) errors.push("sitemap.xml contains no URLs");
-  if (sitemapUrls.length !== 36) {
-    errors.push(`sitemap.xml contains ${sitemapUrls.length} URLs, expected 36`);
+  if (sitemapUrls.length !== 49) {
+    errors.push(`sitemap.xml contains ${sitemapUrls.length} URLs, expected 49`);
   }
 
   const duplicateSitemapUrls = sitemapUrls.filter(

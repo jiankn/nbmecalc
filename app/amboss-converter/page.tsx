@@ -220,6 +220,17 @@ export default function AmbossConverterPage() {
             preferences.
           </p>
           <p className="mt-4 text-sm text-gray-700">
+            Wondering how reliable AMBOSS scores are next to NBME CCSSA forms? Read our guide on{" "}
+            <Link
+              href="/blog/how-accurate-is-amboss-score-predictor-step-2"
+              data-indexing-context="related"
+              className="font-semibold text-mint-800 underline underline-offset-4"
+            >
+              how accurate the AMBOSS score predictor is for Step 2 CK
+            </Link>
+            .
+          </p>
+          <p className="mt-4 text-sm text-gray-700">
             Deciding between products rather than entering a score? Read the{" "}
             <Link
               href="/compare/vs-amboss-predictor"

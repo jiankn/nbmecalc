@@ -71,7 +71,6 @@ export const metadata: Metadata = {
     "nbme conversion chart",
     "nbme 32 score conversion",
     "nbme 30 score conversion",
-    "nbme score conversion step 3",
   ],
   alternates: { canonical: "https://nbmecalc.com/nbme-score-conversion" },
   openGraph: {
@@ -175,7 +174,7 @@ const formFamilySections = [
     note:
       "Current CCMSA reports use a 10–800 Assessment Score. NBME says that score is not a Step 3 prediction, so this page does not publish a Form 6 or Form 7 chart.",
     href: "/step-3-predictor#ccmsa-conversion",
-    cta: "NBME 6, 7, and 8 CCMSA score interpretation",
+    cta: "NBME 6, 7, and 8 Step 3 score conversion",
   },
 ];
 
@@ -346,7 +345,7 @@ export default function NbmeScoreConversionPage() {
                 The current CCMSA reports a 10–800 assessment score, not a Step 3 score, and NBME does not publish a
                 conversion. See how to read Forms 6, 7, and 8 in the{" "}
                 <Link href="/step-3-predictor#ccmsa-conversion" data-indexing-context="related" className="font-semibold text-mint-800 underline underline-offset-4">
-                  Step 3 CCMSA score guide
+                  Step 3 score predictor &amp; NBME 6, 7, 8 CCMSA guide
                 </Link>{" "}
                 page.
               </p>

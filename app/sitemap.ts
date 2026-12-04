@@ -27,16 +27,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Bing Copilot citation follow-up: quick-answer block on the conversion page,
   // 215–225 percentile cards (around the 218 passing score).
   const aiCitationUpdate = new Date("2026-10-14");
-  // AMBOSS predictor query moved to the converter; Step 3 NBME 6/7
-  // conversion links now point only at the Step 3 page.
-  const queryOwnershipUpdate = new Date("2026-11-17");
   const formPlannerUpdate = new Date("2026-11-25");
+  const blogFunnelUpdate = new Date("2026-12-04");
 
   const liveRoutes: MetadataRoute.Sitemap = [
-    { url: SITE_URL, lastModified: queryOwnershipUpdate, changeFrequency: "weekly", priority: 1.0 },
+    { url: SITE_URL, lastModified: blogFunnelUpdate, changeFrequency: "weekly", priority: 1.0 },
 
     // Core SEO landing pages
-    { url: `${SITE_URL}/nbme-score-conversion`, lastModified: formPlannerUpdate, changeFrequency: "weekly", priority: 0.95 },
+    { url: `${SITE_URL}/nbme-score-conversion`, lastModified: blogFunnelUpdate, changeFrequency: "weekly", priority: 0.95 },
     { url: `${SITE_URL}/nbme-15-score-conversion`, lastModified: rankingFixUpdate, changeFrequency: "monthly", priority: 0.75 },
     { url: `${SITE_URL}/nbme-16-score-conversion`, lastModified: rankingFixUpdate, changeFrequency: "monthly", priority: 0.78 },
     { url: `${SITE_URL}/nbme-30-score-conversion`, lastModified: formPilotUpdate, changeFrequency: "monthly", priority: 0.72 },
@@ -44,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/nbme-forms-step-2-ck`, lastModified: formPlannerUpdate },
     { url: `${SITE_URL}/step-1-predictor`, lastModified: predictorFixUpdate, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/step-2-predictor`, lastModified: rankingFixUpdate, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${SITE_URL}/step-3-predictor`, lastModified: formPlannerUpdate, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${SITE_URL}/step-3-predictor`, lastModified: blogFunnelUpdate, changeFrequency: "weekly", priority: 0.85 },
     { url: `${SITE_URL}/step-2-ck-percentile`, lastModified: aiCitationUpdate, changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE_URL}/nbme-step-1-score-conversion`, lastModified: percentileLaunch, changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE_URL}/usmle-pass-rates`, lastModified: percentileLaunch, changeFrequency: "monthly", priority: 0.75 },
@@ -67,18 +65,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/uwsa-1-to-step-2`, lastModified: percentileLaunch, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/uwsa-2-to-step-2`, lastModified: percentileLaunch, changeFrequency: "weekly", priority: 0.85 },
     { url: `${SITE_URL}/free-120-predictor`, lastModified: percentileLaunch, changeFrequency: "weekly", priority: 0.85 },
-    { url: `${SITE_URL}/amboss-converter`, lastModified: queryOwnershipUpdate, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${SITE_URL}/amboss-converter`, lastModified: blogFunnelUpdate, changeFrequency: "weekly", priority: 0.85 },
     { url: `${SITE_URL}/cms-converter`, lastModified: rankingFixUpdate, changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/cms-forms-step-2-ck`, lastModified: formPlannerUpdate, changeFrequency: "monthly", priority: 0.78 },
+    { url: `${SITE_URL}/cms-forms-step-2-ck`, lastModified: blogFunnelUpdate, changeFrequency: "monthly", priority: 0.78 },
 
     // Comparison pages
     { url: `${SITE_URL}/compare/best-usmle-score-predictor`, lastModified: indexingRemediationUpdate, changeFrequency: "monthly", priority: 0.75 },
     { url: `${SITE_URL}/compare/vs-predictmystepscore`, lastModified: seoAlignmentUpdate, changeFrequency: "monthly", priority: 0.65 },
-    { url: `${SITE_URL}/compare/vs-amboss-predictor`, lastModified: new Date("2026-11-25"), changeFrequency: "monthly", priority: 0.65 },
+    { url: `${SITE_URL}/compare/vs-amboss-predictor`, lastModified: blogFunnelUpdate, changeFrequency: "monthly", priority: 0.65 },
     { url: `${SITE_URL}/compare/vs-nbcalc`, lastModified: seoAlignmentUpdate, changeFrequency: "monthly", priority: 0.65 },
 
     // The blog hub is an indexable editorial navigation page.
-    { url: `${SITE_URL}/blog`, lastModified: indexingRemediationUpdate, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${SITE_URL}/blog`, lastModified: blogFunnelUpdate, changeFrequency: "weekly", priority: 0.7 },
 
     // Blog posts are derived from BLOG_POSTS. Drafts are skipped so the
     // sitemap stays consistent with each post's robots meta tag.
